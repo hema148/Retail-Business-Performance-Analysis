@@ -45,12 +45,12 @@ This project uses the Sample Superstore dataset containing 9,994 records to tran
 The dashboard includes 8 KPIs to monitor overall retail business performance.
 
 - Sales Performance
-- Profitability
 - Order Performance
-- Quantity Performance
 - Customer Performance
-- Average Order Value
-- Profitability Metrics
+- Segment Analysis
+- Regional Analysis
+- categorical Analysis
+- Statewise Analysis
 - Additional Business Performance Metrics
 
 ### Dashboard Visualizations
